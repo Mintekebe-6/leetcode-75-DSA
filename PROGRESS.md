@@ -5,13 +5,13 @@
 | item                    | value                                 |
 |-------------------------|---------------------------------------|
 | total questions         | 75                                    |
-| completed questions     | 21                                    |
-| remaining questions     | 54                                    |
-| questions tested        | 21                                    |
-| questions committed     | 21                                    |
-| questions pushed        | 21                                    |
-| current batch number    | 1 (done on 2026-12-30)                |
-| next batch              | 2 (questions 22-36)                   |
+| completed questions     | 36                                    |
+| remaining questions     | 39                                    |
+| questions tested        | 36                                    |
+| questions committed     | 36                                    |
+| questions pushed        | 36                                    |
+| current batch number    | 2 (done on 2026-12-30)                |
+| next batch              | 3 (questions 37-51)                   |
 | daily limit             | 15 questions maximum                  |
 
 ## batches
@@ -20,7 +20,7 @@
 |-------|-----------|------------|--------|-----------|--------|
 | 0     | 1-6 (my own start, done before the batches) | 2026-12-19 to 2026-12-23 | yes (accepted on LeetCode) | yes | yes |
 | 1     | 7-21      | 2026-12-30 | yes    | yes       | yes    |
-| 2     | 22-36     | -          | -      | -         | -      |
+| 2     | 22-36     | 2026-12-30 | yes    | yes       | yes    |
 | 3     | 37-51     | -          | -      | -         | -      |
 | 4     | 52-66     | -          | -      | -         | -      |
 | 5     | 67-75     | -          | -      | -         | -      |
@@ -52,21 +52,21 @@ status: done / todo
 | 19 | Prefix-Sum       | 724. Find Pivot Index                                      | done   | 1     |
 | 20 | HashMap-Set      | 2215. Find the Difference of Two Arrays                    | done   | 1     |
 | 21 | HashMap-Set      | 1207. Unique Number of Occurrences                         | done   | 1     |
-| 22 | HashMap-Set      | 1657. Determine if Two Strings Are Close                   | todo   | 2     |
-| 23 | HashMap-Set      | 2352. Equal Row and Column Pairs                           | todo   | 2     |
-| 24 | Stack            | 2390. Removing Stars From a String                         | todo   | 2     |
-| 25 | Stack            | 735. Asteroid Collision                                    | todo   | 2     |
-| 26 | Stack            | 394. Decode String                                         | todo   | 2     |
-| 27 | Queue            | 933. Number of Recent Calls                                | todo   | 2     |
-| 28 | Queue            | 649. Dota2 Senate                                          | todo   | 2     |
-| 29 | Linked-List      | 2095. Delete the Middle Node of a Linked List              | todo   | 2     |
-| 30 | Linked-List      | 328. Odd Even Linked List                                  | todo   | 2     |
-| 31 | Linked-List      | 206. Reverse Linked List                                   | todo   | 2     |
-| 32 | Linked-List      | 2130. Maximum Twin Sum of a Linked List                    | todo   | 2     |
-| 33 | Binary-Tree-DFS  | 104. Maximum Depth of Binary Tree                          | todo   | 2     |
-| 34 | Binary-Tree-DFS  | 872. Leaf-Similar Trees                                    | todo   | 2     |
-| 35 | Binary-Tree-DFS  | 1448. Count Good Nodes in Binary Tree                      | todo   | 2     |
-| 36 | Binary-Tree-DFS  | 437. Path Sum III                                          | todo   | 2     |
+| 22 | HashMap-Set      | 1657. Determine if Two Strings Are Close                   | done   | 2     |
+| 23 | HashMap-Set      | 2352. Equal Row and Column Pairs                           | done   | 2     |
+| 24 | Stack            | 2390. Removing Stars From a String                         | done   | 2     |
+| 25 | Stack            | 735. Asteroid Collision                                    | done   | 2     |
+| 26 | Stack            | 394. Decode String                                         | done   | 2     |
+| 27 | Queue            | 933. Number of Recent Calls                                | done   | 2     |
+| 28 | Queue            | 649. Dota2 Senate                                          | done   | 2     |
+| 29 | Linked-List      | 2095. Delete the Middle Node of a Linked List              | done   | 2     |
+| 30 | Linked-List      | 328. Odd Even Linked List                                  | done   | 2     |
+| 31 | Linked-List      | 206. Reverse Linked List                                   | done   | 2     |
+| 32 | Linked-List      | 2130. Maximum Twin Sum of a Linked List                    | done   | 2     |
+| 33 | Binary-Tree-DFS  | 104. Maximum Depth of Binary Tree                          | done   | 2     |
+| 34 | Binary-Tree-DFS  | 872. Leaf-Similar Trees                                    | done   | 2     |
+| 35 | Binary-Tree-DFS  | 1448. Count Good Nodes in Binary Tree                      | done   | 2     |
+| 36 | Binary-Tree-DFS  | 437. Path Sum III                                          | done   | 2     |
 | 37 | Binary-Tree-DFS  | 1372. Longest ZigZag Path in a Binary Tree                 | todo   | 3     |
 | 38 | Binary-Tree-DFS  | 236. Lowest Common Ancestor of a Binary Tree               | todo   | 3     |
 | 39 | Binary-Tree-BFS  | 199. Binary Tree Right Side View                           | todo   | 3     |
@@ -112,3 +112,5 @@ status: done / todo
 - every question has its own folder: `Topic/NUMBER. Title/` with `NUMBER. Title.py` and `NUMBER. Title.md`
 - the `.png` is my own LeetCode accepted screenshot. i add it after i submit the solution on LeetCode
 - batch 1 was tested by running every `.py` file with the LeetCode examples and with random test cases compared to a brute force answer
+- batch 2 was tested the same way. the linked list and tree `.py` files have small helpers (`ListNode`, `TreeNode`, `build_list`, `build_tree`, `to_list`) so they can run outside LeetCode
+- batch 1 and batch 2 were both done on 2026-12-30 (i chose to do batch 2 on the same day)
