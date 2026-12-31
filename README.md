@@ -99,4 +99,10 @@ My Python solutions to the LeetCode 75 study plan, grouped by topic. See [PROGRE
 | 450 | Delete Node in a BST | [code](Binary-Search-Tree/450.%20Delete%20Node%20in%20a%20BST/450.%20Delete%20Node%20in%20a%20BST.py) | [notes](Binary-Search-Tree/450.%20Delete%20Node%20in%20a%20BST/450.%20Delete%20Node%20in%20a%20BST.md) |
 | 700 | Search in a Binary Search Tree | [code](Binary-Search-Tree/700.%20Search%20in%20a%20Binary%20Search%20Tree/700.%20Search%20in%20a%20Binary%20Search%20Tree.py) | [notes](Binary-Search-Tree/700.%20Search%20in%20a%20Binary%20Search%20Tree/700.%20Search%20in%20a%20Binary%20Search%20Tree.md) |
 
-**Total solved: 42**
+## Graphs DFS
+
+| # | Problem | Solution | Notes |
+|---|---------|----------|-------|
+| 841 | Keys and Rooms | [code](Graphs-DFS/841.%20Keys%20and%20Rooms/841.%20Keys%20and%20Rooms.py) | [notes](Graphs-DFS/841.%20Keys%20and%20Rooms/841.%20Keys%20and%20Rooms.md) |
+
+**Total solved: 43**
