@@ -85,4 +85,10 @@ My Python solutions to the LeetCode 75 study plan, grouped by topic. See [PROGRE
 | 1372 | Longest ZigZag Path in a Binary Tree | [code](Binary-Tree-DFS/1372.%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree/1372.%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree.py) | [notes](Binary-Tree-DFS/1372.%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree/1372.%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree.md) |
 | 1448 | Count Good Nodes in Binary Tree | [code](Binary-Tree-DFS/1448.%20Count%20Good%20Nodes%20in%20Binary%20Tree/1448.%20Count%20Good%20Nodes%20in%20Binary%20Tree.py) | [notes](Binary-Tree-DFS/1448.%20Count%20Good%20Nodes%20in%20Binary%20Tree/1448.%20Count%20Good%20Nodes%20in%20Binary%20Tree.md) |
 
-**Total solved: 38**
+## Binary Tree BFS
+
+| # | Problem | Solution | Notes |
+|---|---------|----------|-------|
+| 199 | Binary Tree Right Side View | [code](Binary-Tree-BFS/199.%20Binary%20Tree%20Right%20Side%20View/199.%20Binary%20Tree%20Right%20Side%20View.py) | [notes](Binary-Tree-BFS/199.%20Binary%20Tree%20Right%20Side%20View/199.%20Binary%20Tree%20Right%20Side%20View.md) |
+
+**Total solved: 39**

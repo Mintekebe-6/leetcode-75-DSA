@@ -5,10 +5,10 @@
 | item                    | value                                 |
 |-------------------------|---------------------------------------|
 | total questions         | 75                                    |
-| completed questions     | 38                                    |
-| remaining questions     | 37                                    |
-| questions tested        | 38                                    |
-| questions committed     | 38                                    |
+| completed questions     | 39                                    |
+| remaining questions     | 36                                    |
+| questions tested        | 39                                    |
+| questions committed     | 39                                    |
 | questions pushed        | 36                                    |
 | current batch number    | 2 (done on 2026-12-30)                |
 | next batch              | 3 (questions 37-51)                   |
@@ -69,7 +69,7 @@ status: done / todo
 | 36 | Binary-Tree-DFS  | 437. Path Sum III                                          | done   | 2     |
 | 37 | Binary-Tree-DFS  | 1372. Longest ZigZag Path in a Binary Tree                 | done   | 3     |
 | 38 | Binary-Tree-DFS  | 236. Lowest Common Ancestor of a Binary Tree               | done   | 3     |
-| 39 | Binary-Tree-BFS  | 199. Binary Tree Right Side View                           | todo   | 3     |
+| 39 | Binary-Tree-BFS  | 199. Binary Tree Right Side View                           | done   | 3     |
 | 40 | Binary-Tree-BFS  | 1161. Maximum Level Sum of a Binary Tree                   | todo   | 3     |
 | 41 | Binary-Search-Tree | 700. Search in a Binary Search Tree                      | todo   | 3     |
 | 42 | Binary-Search-Tree | 450. Delete Node in a BST                                | todo   | 3     |
