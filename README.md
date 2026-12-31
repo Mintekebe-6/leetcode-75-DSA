@@ -105,5 +105,6 @@ My Python solutions to the LeetCode 75 study plan, grouped by topic. See [PROGRE
 |---|---------|----------|-------|
 | 547 | Number of Provinces | [code](Graphs-DFS/547.%20Number%20of%20Provinces/547.%20Number%20of%20Provinces.py) | [notes](Graphs-DFS/547.%20Number%20of%20Provinces/547.%20Number%20of%20Provinces.md) |
 | 841 | Keys and Rooms | [code](Graphs-DFS/841.%20Keys%20and%20Rooms/841.%20Keys%20and%20Rooms.py) | [notes](Graphs-DFS/841.%20Keys%20and%20Rooms/841.%20Keys%20and%20Rooms.md) |
+| 1466 | Reorder Routes to Make All Paths Lead to the City Zero | [code](Graphs-DFS/1466.%20Reorder%20Routes%20to%20Make%20All%20Paths%20Lead%20to%20the%20City%20Zero/1466.%20Reorder%20Routes%20to%20Make%20All%20Paths%20Lead%20to%20the%20City%20Zero.py) | [notes](Graphs-DFS/1466.%20Reorder%20Routes%20to%20Make%20All%20Paths%20Lead%20to%20the%20City%20Zero/1466.%20Reorder%20Routes%20to%20Make%20All%20Paths%20Lead%20to%20the%20City%20Zero.md) |
 
-**Total solved: 44**
+**Total solved: 45**

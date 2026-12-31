@@ -5,10 +5,10 @@
 | item                    | value                                 |
 |-------------------------|---------------------------------------|
 | total questions         | 75                                    |
-| completed questions     | 44                                    |
-| remaining questions     | 31                                    |
-| questions tested        | 44                                    |
-| questions committed     | 44                                    |
+| completed questions     | 45                                    |
+| remaining questions     | 30                                    |
+| questions tested        | 45                                    |
+| questions committed     | 45                                    |
 | questions pushed        | 36                                    |
 | current batch number    | 2 (done on 2026-12-30)                |
 | next batch              | 3 (questions 37-51)                   |
@@ -75,7 +75,7 @@ status: done / todo
 | 42 | Binary-Search-Tree | 450. Delete Node in a BST                                | done   | 3     |
 | 43 | Graphs-DFS       | 841. Keys and Rooms                                        | done   | 3     |
 | 44 | Graphs-DFS       | 547. Number of Provinces                                   | done   | 3     |
-| 45 | Graphs-DFS       | 1466. Reorder Routes to Make All Paths Lead to the City Zero | todo | 3     |
+| 45 | Graphs-DFS       | 1466. Reorder Routes to Make All Paths Lead to the City Zero | done | 3     |
 | 46 | Graphs-DFS       | 399. Evaluate Division                                     | todo   | 3     |
 | 47 | Graphs-BFS       | 1926. Nearest Exit from Entrance in Maze                   | todo   | 3     |
 | 48 | Graphs-BFS       | 994. Rotting Oranges                                       | todo   | 3     |
