@@ -5,13 +5,13 @@
 | item                    | value                                 |
 |-------------------------|---------------------------------------|
 | total questions         | 75                                    |
-| completed questions     | 45                                    |
-| remaining questions     | 30                                    |
-| questions tested        | 45                                    |
-| questions committed     | 45                                    |
+| completed questions     | 46                                    |
+| remaining questions     | 29                                    |
+| questions tested        | 46                                    |
+| questions committed     | 46                                    |
 | questions pushed        | 36                                    |
-| current batch number    | 2 (done on 2026-12-30)                |
-| next batch              | 3 (questions 37-51)                   |
+| current batch number    | 3 (37-46 done on 2026-12-31)           |
+| next batch              | 3 continues (questions 47-51)        |
 | daily limit             | 15 questions maximum                  |
 
 ## batches
@@ -21,7 +21,7 @@
 | 0     | 1-6 (my own start, done before the batches) | 2026-12-19 to 2026-12-23 | yes (accepted on LeetCode) | yes | yes |
 | 1     | 7-21      | 2026-12-30 | yes    | yes       | yes    |
 | 2     | 22-36     | 2026-12-30 | yes    | yes       | yes    |
-| 3     | 37-51     | -          | -      | -         | -      |
+| 3     | 37-51     | 2026-12-31 (37-46 done, 47-51 todo) | 37-46 yes | 37-46 yes | no |
 | 4     | 52-66     | -          | -      | -         | -      |
 | 5     | 67-75     | -          | -      | -         | -      |
 
@@ -76,7 +76,7 @@ status: done / todo
 | 43 | Graphs-DFS       | 841. Keys and Rooms                                        | done   | 3     |
 | 44 | Graphs-DFS       | 547. Number of Provinces                                   | done   | 3     |
 | 45 | Graphs-DFS       | 1466. Reorder Routes to Make All Paths Lead to the City Zero | done | 3     |
-| 46 | Graphs-DFS       | 399. Evaluate Division                                     | todo   | 3     |
+| 46 | Graphs-DFS       | 399. Evaluate Division                                     | done   | 3     |
 | 47 | Graphs-BFS       | 1926. Nearest Exit from Entrance in Maze                   | todo   | 3     |
 | 48 | Graphs-BFS       | 994. Rotting Oranges                                       | todo   | 3     |
 | 49 | Heap-Priority-Queue | 215. Kth Largest Element in an Array                    | todo   | 3     |
@@ -114,3 +114,4 @@ status: done / todo
 - batch 1 was tested by running every `.py` file with the LeetCode examples and with random test cases compared to a brute force answer
 - batch 2 was tested the same way. the linked list and tree `.py` files have small helpers (`ListNode`, `TreeNode`, `build_list`, `build_tree`, `to_list`) so they can run outside LeetCode
 - batch 1 and batch 2 were both done on 2026-12-30 (i chose to do batch 2 on the same day)
+- batch 3, questions 37-46 were done on 2026-12-31 and tested the same way (random tests against a brute force answer, plus edge cases like an empty tree, deleting the root, and a very deep tree). they are not pushed yet
