@@ -92,4 +92,10 @@ My Python solutions to the LeetCode 75 study plan, grouped by topic. See [PROGRE
 | 199 | Binary Tree Right Side View | [code](Binary-Tree-BFS/199.%20Binary%20Tree%20Right%20Side%20View/199.%20Binary%20Tree%20Right%20Side%20View.py) | [notes](Binary-Tree-BFS/199.%20Binary%20Tree%20Right%20Side%20View/199.%20Binary%20Tree%20Right%20Side%20View.md) |
 | 1161 | Maximum Level Sum of a Binary Tree | [code](Binary-Tree-BFS/1161.%20Maximum%20Level%20Sum%20of%20a%20Binary%20Tree/1161.%20Maximum%20Level%20Sum%20of%20a%20Binary%20Tree.py) | [notes](Binary-Tree-BFS/1161.%20Maximum%20Level%20Sum%20of%20a%20Binary%20Tree/1161.%20Maximum%20Level%20Sum%20of%20a%20Binary%20Tree.md) |
 
-**Total solved: 40**
+## Binary Search Tree
+
+| # | Problem | Solution | Notes |
+|---|---------|----------|-------|
+| 700 | Search in a Binary Search Tree | [code](Binary-Search-Tree/700.%20Search%20in%20a%20Binary%20Search%20Tree/700.%20Search%20in%20a%20Binary%20Search%20Tree.py) | [notes](Binary-Search-Tree/700.%20Search%20in%20a%20Binary%20Search%20Tree/700.%20Search%20in%20a%20Binary%20Search%20Tree.md) |
+
+**Total solved: 41**
