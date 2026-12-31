@@ -81,6 +81,7 @@ My Python solutions to the LeetCode 75 study plan, grouped by topic. See [PROGRE
 | 104 | Maximum Depth of Binary Tree | [code](Binary-Tree-DFS/104.%20Maximum%20Depth%20of%20Binary%20Tree/104.%20Maximum%20Depth%20of%20Binary%20Tree.py) | [notes](Binary-Tree-DFS/104.%20Maximum%20Depth%20of%20Binary%20Tree/104.%20Maximum%20Depth%20of%20Binary%20Tree.md) |
 | 437 | Path Sum III | [code](Binary-Tree-DFS/437.%20Path%20Sum%20III/437.%20Path%20Sum%20III.py) | [notes](Binary-Tree-DFS/437.%20Path%20Sum%20III/437.%20Path%20Sum%20III.md) |
 | 872 | Leaf-Similar Trees | [code](Binary-Tree-DFS/872.%20Leaf-Similar%20Trees/872.%20Leaf-Similar%20Trees.py) | [notes](Binary-Tree-DFS/872.%20Leaf-Similar%20Trees/872.%20Leaf-Similar%20Trees.md) |
+| 1372 | Longest ZigZag Path in a Binary Tree | [code](Binary-Tree-DFS/1372.%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree/1372.%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree.py) | [notes](Binary-Tree-DFS/1372.%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree/1372.%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree.md) |
 | 1448 | Count Good Nodes in Binary Tree | [code](Binary-Tree-DFS/1448.%20Count%20Good%20Nodes%20in%20Binary%20Tree/1448.%20Count%20Good%20Nodes%20in%20Binary%20Tree.py) | [notes](Binary-Tree-DFS/1448.%20Count%20Good%20Nodes%20in%20Binary%20Tree/1448.%20Count%20Good%20Nodes%20in%20Binary%20Tree.md) |
 
-**Total solved: 36**
+**Total solved: 37**
