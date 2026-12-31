@@ -103,6 +103,7 @@ My Python solutions to the LeetCode 75 study plan, grouped by topic. See [PROGRE
 
 | # | Problem | Solution | Notes |
 |---|---------|----------|-------|
+| 547 | Number of Provinces | [code](Graphs-DFS/547.%20Number%20of%20Provinces/547.%20Number%20of%20Provinces.py) | [notes](Graphs-DFS/547.%20Number%20of%20Provinces/547.%20Number%20of%20Provinces.md) |
 | 841 | Keys and Rooms | [code](Graphs-DFS/841.%20Keys%20and%20Rooms/841.%20Keys%20and%20Rooms.py) | [notes](Graphs-DFS/841.%20Keys%20and%20Rooms/841.%20Keys%20and%20Rooms.md) |
 
-**Total solved: 43**
+**Total solved: 44**
