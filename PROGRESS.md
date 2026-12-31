@@ -5,10 +5,10 @@
 | item                    | value                                 |
 |-------------------------|---------------------------------------|
 | total questions         | 75                                    |
-| completed questions     | 41                                    |
-| remaining questions     | 34                                    |
-| questions tested        | 41                                    |
-| questions committed     | 41                                    |
+| completed questions     | 42                                    |
+| remaining questions     | 33                                    |
+| questions tested        | 42                                    |
+| questions committed     | 42                                    |
 | questions pushed        | 36                                    |
 | current batch number    | 2 (done on 2026-12-30)                |
 | next batch              | 3 (questions 37-51)                   |
@@ -72,7 +72,7 @@ status: done / todo
 | 39 | Binary-Tree-BFS  | 199. Binary Tree Right Side View                           | done   | 3     |
 | 40 | Binary-Tree-BFS  | 1161. Maximum Level Sum of a Binary Tree                   | done   | 3     |
 | 41 | Binary-Search-Tree | 700. Search in a Binary Search Tree                      | done   | 3     |
-| 42 | Binary-Search-Tree | 450. Delete Node in a BST                                | todo   | 3     |
+| 42 | Binary-Search-Tree | 450. Delete Node in a BST                                | done   | 3     |
 | 43 | Graphs-DFS       | 841. Keys and Rooms                                        | todo   | 3     |
 | 44 | Graphs-DFS       | 547. Number of Provinces                                   | todo   | 3     |
 | 45 | Graphs-DFS       | 1466. Reorder Routes to Make All Paths Lead to the City Zero | todo | 3     |
