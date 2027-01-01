@@ -15,6 +15,6 @@ class Solution:
         return max_count
 
 solution = Solution()
-print(solution.maxVowels("abciiidef", 3))  # Output: 3
-print(solution.maxVowels("aeiou", 2))      # Output: 2
-print(solution.maxVowels("leetcode", 3))   # Output: 2
+print(solution.maxVowels("abciiidef", 3))
+print(solution.maxVowels("aeiou", 2))
+print(solution.maxVowels("leetcode", 3))

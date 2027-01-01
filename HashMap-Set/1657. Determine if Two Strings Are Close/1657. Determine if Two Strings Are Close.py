@@ -13,6 +13,6 @@ class Solution:
         return sorted(count1.values()) == sorted(count2.values())
 
 solution = Solution()
-print(solution.closeStrings("abc", "bca"))        # Output: True
-print(solution.closeStrings("a", "aa"))           # Output: False
-print(solution.closeStrings("cabbba", "abbccc"))  # Output: True
+print(solution.closeStrings("abc", "bca"))
+print(solution.closeStrings("a", "aa"))
+print(solution.closeStrings("cabbba", "abbccc"))

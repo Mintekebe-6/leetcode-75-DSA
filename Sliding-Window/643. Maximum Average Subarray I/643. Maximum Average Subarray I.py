@@ -8,5 +8,5 @@ class Solution:
         return max_sum / k
 
 solution = Solution()
-print(solution.findMaxAverage([1,12,-5,-6,50,3], 4))  # Output: 12.75
-print(solution.findMaxAverage([5], 1))                # Output: 5.0
+print(solution.findMaxAverage([1,12,-5,-6,50,3], 4))
+print(solution.findMaxAverage([5], 1))

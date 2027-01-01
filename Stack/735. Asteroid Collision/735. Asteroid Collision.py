@@ -16,7 +16,7 @@ class Solution:
         return stack
 
 solution = Solution()
-print(solution.asteroidCollision([5,10,-5]))     # Output: [5, 10]
-print(solution.asteroidCollision([8,-8]))        # Output: []
-print(solution.asteroidCollision([10,2,-5]))     # Output: [10]
-print(solution.asteroidCollision([3,5,-6,2,-1,4]))  # Output: [-6, 2, 4]
+print(solution.asteroidCollision([5,10,-5]))
+print(solution.asteroidCollision([8,-8]))
+print(solution.asteroidCollision([10,2,-5]))
+print(solution.asteroidCollision([3,5,-6,2,-1,4]))

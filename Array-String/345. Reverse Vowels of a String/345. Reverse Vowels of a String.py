@@ -16,5 +16,5 @@ class Solution:
         return "".join(chars)
 
 solution = Solution()
-print(solution.reverseVowels("IceCreAm"))  # Output: "AceCreIm"
-print(solution.reverseVowels("leetcode"))  # Output: "leotcede"
+print(solution.reverseVowels("IceCreAm"))
+print(solution.reverseVowels("leetcode"))

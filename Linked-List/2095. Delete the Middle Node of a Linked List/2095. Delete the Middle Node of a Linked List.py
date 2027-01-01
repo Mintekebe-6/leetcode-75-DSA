@@ -17,7 +17,6 @@ class Solution:
         slow.next = slow.next.next
         return head
 
-# helpers to test the code outside LeetCode
 def build_list(values):
     dummy = ListNode()
     tail = dummy
@@ -34,6 +33,6 @@ def to_list(head):
     return values
 
 solution = Solution()
-print(to_list(solution.deleteMiddle(build_list([1,3,4,7,1,2,6]))))  # Output: [1, 3, 4, 1, 2, 6]
-print(to_list(solution.deleteMiddle(build_list([1,2,3,4]))))        # Output: [1, 2, 4]
-print(to_list(solution.deleteMiddle(build_list([2,1]))))            # Output: [2]
+print(to_list(solution.deleteMiddle(build_list([1,3,4,7,1,2,6]))))
+print(to_list(solution.deleteMiddle(build_list([1,2,3,4]))))
+print(to_list(solution.deleteMiddle(build_list([2,1]))))

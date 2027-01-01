@@ -7,5 +7,5 @@ class Solution:
         return [only1, only2]
 
 solution = Solution()
-print(solution.findDifference([1,2,3], [2,4,6]))      # Output: [[1, 3], [4, 6]]
-print(solution.findDifference([1,2,3,3], [1,1,2,2]))  # Output: [[3], []]
+print(solution.findDifference([1,2,3], [2,4,6]))
+print(solution.findDifference([1,2,3,3], [1,1,2,2]))

@@ -11,7 +11,7 @@ class Solution:
     def lowestCommonAncestor(self, root: TreeNode, p: TreeNode, q: TreeNode) -> TreeNode:
         parent = {root: None}
         stack = [root]
-        while p not in parent or q not in parent:   # walk down until p and q both have a parent
+        while p not in parent or q not in parent:
             node = stack.pop()
             for child in (node.left, node.right):
                 if child:
@@ -19,14 +19,13 @@ class Solution:
                     stack.append(child)
 
         ancestors = set()
-        while p:                # every node from p up to the root
+        while p:
             ancestors.add(p)
             p = parent[p]
-        while q not in ancestors:   # go up from q until we meet one of them
+        while q not in ancestors:
             q = parent[q]
         return q
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -57,7 +56,7 @@ def find(root, val):
 
 solution = Solution()
 root = build_tree([3,5,1,6,2,0,8,None,None,7,4])
-print(solution.lowestCommonAncestor(root, find(root, 5), find(root, 1)).val)   # Output: 3
-print(solution.lowestCommonAncestor(root, find(root, 5), find(root, 4)).val)   # Output: 5
+print(solution.lowestCommonAncestor(root, find(root, 5), find(root, 1)).val)
+print(solution.lowestCommonAncestor(root, find(root, 5), find(root, 4)).val)
 root = build_tree([1,2])
-print(solution.lowestCommonAncestor(root, find(root, 1), find(root, 2)).val)   # Output: 1
+print(solution.lowestCommonAncestor(root, find(root, 1), find(root, 2)).val)

@@ -13,7 +13,6 @@ class Solution:
             return 0
         return 1 + max(self.maxDepth(root.left), self.maxDepth(root.right))
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -33,5 +32,5 @@ def build_tree(values):
     return root
 
 solution = Solution()
-print(solution.maxDepth(build_tree([3,9,20,None,None,15,7])))  # Output: 3
-print(solution.maxDepth(build_tree([1,None,2])))               # Output: 2
+print(solution.maxDepth(build_tree([3,9,20,None,None,15,7])))
+print(solution.maxDepth(build_tree([1,None,2])))

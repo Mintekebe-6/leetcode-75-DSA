@@ -7,20 +7,17 @@ class ListNode:
 
 class Solution:
     def pairSum(self, head: Optional[ListNode]) -> int:
-        # find the start of the second half
         slow = head
         fast = head
         while fast and fast.next:
             slow = slow.next
             fast = fast.next.next
-        # reverse the second half
         prev = None
         while slow:
             next_node = slow.next
             slow.next = prev
             prev = slow
             slow = next_node
-        # walk the first half and the reversed second half together
         max_sum = 0
         first = head
         second = prev
@@ -30,7 +27,6 @@ class Solution:
             second = second.next
         return max_sum
 
-# helper to test the code outside LeetCode
 def build_list(values):
     dummy = ListNode()
     tail = dummy
@@ -40,6 +36,6 @@ def build_list(values):
     return dummy.next
 
 solution = Solution()
-print(solution.pairSum(build_list([5,4,2,1])))  # Output: 6
-print(solution.pairSum(build_list([4,2,2,3])))  # Output: 7
-print(solution.pairSum(build_list([1,100000]))) # Output: 100001
+print(solution.pairSum(build_list([5,4,2,1])))
+print(solution.pairSum(build_list([4,2,2,3])))
+print(solution.pairSum(build_list([1,100000])))

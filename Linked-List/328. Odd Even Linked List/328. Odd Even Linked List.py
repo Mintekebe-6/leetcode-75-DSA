@@ -20,7 +20,6 @@ class Solution:
         odd.next = even_head
         return head
 
-# helpers to test the code outside LeetCode
 def build_list(values):
     dummy = ListNode()
     tail = dummy
@@ -37,5 +36,5 @@ def to_list(head):
     return values
 
 solution = Solution()
-print(to_list(solution.oddEvenList(build_list([1,2,3,4,5]))))        # Output: [1, 3, 5, 2, 4]
-print(to_list(solution.oddEvenList(build_list([2,1,3,5,6,4,7]))))    # Output: [2, 3, 6, 7, 1, 5, 4]
+print(to_list(solution.oddEvenList(build_list([1,2,3,4,5]))))
+print(to_list(solution.oddEvenList(build_list([2,1,3,5,6,4,7]))))

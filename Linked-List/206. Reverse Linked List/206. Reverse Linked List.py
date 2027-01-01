@@ -16,7 +16,6 @@ class Solution:
             current = next_node
         return prev
 
-# helpers to test the code outside LeetCode
 def build_list(values):
     dummy = ListNode()
     tail = dummy
@@ -33,6 +32,6 @@ def to_list(head):
     return values
 
 solution = Solution()
-print(to_list(solution.reverseList(build_list([1,2,3,4,5]))))  # Output: [5, 4, 3, 2, 1]
-print(to_list(solution.reverseList(build_list([1,2]))))        # Output: [2, 1]
-print(to_list(solution.reverseList(build_list([]))))           # Output: []
+print(to_list(solution.reverseList(build_list([1,2,3,4,5]))))
+print(to_list(solution.reverseList(build_list([1,2]))))
+print(to_list(solution.reverseList(build_list([]))))

@@ -17,5 +17,5 @@ class Solution:
         return operations
 
 solution = Solution()
-print(solution.maxOperations([1,2,3,4], 5))    # Output: 2
-print(solution.maxOperations([3,1,3,4,3], 6))  # Output: 1
+print(solution.maxOperations([1,2,3,4], 5))
+print(solution.maxOperations([3,1,3,4,3], 6))

@@ -9,5 +9,5 @@ class Solution:
         return "".join(stack)
 
 solution = Solution()
-print(solution.removeStars("leet**cod*e"))  # Output: lecoe
-print(solution.removeStars("erase*****"))   # Output: (empty string)
+print(solution.removeStars("leet**cod*e"))
+print(solution.removeStars("erase*****"))

@@ -9,5 +9,5 @@ class Solution:
         return i == len(s)
 
 solution = Solution()
-print(solution.isSubsequence("abc", "ahbgdc"))  # Output: True
-print(solution.isSubsequence("axc", "ahbgdc"))  # Output: False
+print(solution.isSubsequence("abc", "ahbgdc"))
+print(solution.isSubsequence("axc", "ahbgdc"))

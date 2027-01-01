@@ -24,7 +24,6 @@ class Solution:
         get_leaves(root2, leaves2)
         return leaves1 == leaves2
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -46,5 +45,5 @@ def build_tree(values):
 solution = Solution()
 tree1 = build_tree([3,5,1,6,2,9,8,None,None,7,4])
 tree2 = build_tree([3,5,1,6,7,4,2,None,None,None,None,None,None,9,8])
-print(solution.leafSimilar(tree1, tree2))                                # Output: True
-print(solution.leafSimilar(build_tree([1,2,3]), build_tree([1,3,2])))    # Output: False
+print(solution.leafSimilar(tree1, tree2))
+print(solution.leafSimilar(build_tree([1,2,3]), build_tree([1,3,2])))

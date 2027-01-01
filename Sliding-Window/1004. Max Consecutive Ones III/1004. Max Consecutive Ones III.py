@@ -14,5 +14,5 @@ class Solution:
         return longest
 
 solution = Solution()
-print(solution.longestOnes([1,1,1,0,0,0,1,1,1,1,0], 2))                    # Output: 6
-print(solution.longestOnes([0,0,1,1,0,0,1,1,1,0,1,1,0,0,0,1,1,1,1], 3))  # Output: 10
+print(solution.longestOnes([1,1,1,0,0,0,1,1,1,1,0], 2))
+print(solution.longestOnes([0,0,1,1,0,0,1,1,1,0,1,1,0,0,0,1,1,1,1], 3))

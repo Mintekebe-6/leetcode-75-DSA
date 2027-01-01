@@ -8,5 +8,5 @@ class Solution:
         return highest
 
 solution = Solution()
-print(solution.largestAltitude([-5,1,5,0,-7]))         # Output: 1
-print(solution.largestAltitude([-4,-3,-2,-1,4,3,2]))  # Output: 0
+print(solution.largestAltitude([-5,1,5,0,-7]))
+print(solution.largestAltitude([-4,-3,-2,-1,4,3,2]))

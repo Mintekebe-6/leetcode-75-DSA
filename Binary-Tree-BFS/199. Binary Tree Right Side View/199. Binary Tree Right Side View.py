@@ -14,10 +14,10 @@ class Solution:
         view = []
         queue = deque([root])
         while queue:
-            level_size = len(queue)        # the queue holds exactly one level now
+            level_size = len(queue)
             for i in range(level_size):
                 node = queue.popleft()
-                if i == level_size - 1:    # last node of the level = the one we see
+                if i == level_size - 1:
                     view.append(node.val)
                 if node.left:
                     queue.append(node.left)
@@ -25,7 +25,6 @@ class Solution:
                     queue.append(node.right)
         return view
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -45,7 +44,7 @@ def build_tree(values):
     return root
 
 solution = Solution()
-print(solution.rightSideView(build_tree([1,2,3,None,5,None,4])))      # Output: [1, 3, 4]
-print(solution.rightSideView(build_tree([1,2,3,4,None,None,None,5]))) # Output: [1, 3, 4, 5]
-print(solution.rightSideView(build_tree([1,None,3])))                 # Output: [1, 3]
-print(solution.rightSideView(build_tree([])))                         # Output: []
+print(solution.rightSideView(build_tree([1,2,3,None,5,None,4])))
+print(solution.rightSideView(build_tree([1,2,3,4,None,None,None,5])))
+print(solution.rightSideView(build_tree([1,None,3])))
+print(solution.rightSideView(build_tree([])))

@@ -10,6 +10,6 @@ class Solution:
         return -1
 
 solution = Solution()
-print(solution.pivotIndex([1,7,3,6,5,6]))  # Output: 3
-print(solution.pivotIndex([1,2,3]))        # Output: -1
-print(solution.pivotIndex([2,1,-1]))       # Output: 0
+print(solution.pivotIndex([1,7,3,6,5,6]))
+print(solution.pivotIndex([1,2,3]))
+print(solution.pivotIndex([2,1,-1]))

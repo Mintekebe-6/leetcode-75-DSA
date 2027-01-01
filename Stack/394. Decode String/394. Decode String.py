@@ -18,6 +18,6 @@ class Solution:
         return current
 
 solution = Solution()
-print(solution.decodeString("3[a]2[bc]"))      # Output: aaabcbc
-print(solution.decodeString("3[a2[c]]"))       # Output: accaccacc
-print(solution.decodeString("2[abc]3[cd]ef"))  # Output: abcabccdcdcdef
+print(solution.decodeString("3[a]2[bc]"))
+print(solution.decodeString("3[a2[c]]"))
+print(solution.decodeString("2[abc]3[cd]ef"))

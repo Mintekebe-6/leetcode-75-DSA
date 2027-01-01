@@ -23,12 +23,11 @@ class Solution:
                     queue.append(node.left)
                 if node.right:
                     queue.append(node.right)
-            if level_sum > best_sum:      # only bigger, so a tie keeps the smaller level
+            if level_sum > best_sum:
                 best_sum = level_sum
                 best_level = level
         return best_level
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -48,6 +47,6 @@ def build_tree(values):
     return root
 
 solution = Solution()
-print(solution.maxLevelSum(build_tree([1,7,0,7,-8,None,None])))                          # Output: 2
-print(solution.maxLevelSum(build_tree([989,None,10250,98693,-89388,None,None,None,-32127])))   # Output: 2
-print(solution.maxLevelSum(build_tree([-1,-2,-3])))                                     # Output: 1
+print(solution.maxLevelSum(build_tree([1,7,0,7,-8,None,None])))
+print(solution.maxLevelSum(build_tree([989,None,10250,98693,-89388,None,None,None,-32127])))
+print(solution.maxLevelSum(build_tree([-1,-2,-3])))

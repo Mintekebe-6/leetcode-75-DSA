@@ -20,5 +20,5 @@ class Solution:
         return "Radiant" if radiant else "Dire"
 
 solution = Solution()
-print(solution.predictPartyVictory("RD"))   # Output: Radiant
-print(solution.predictPartyVictory("RDD"))  # Output: Dire
+print(solution.predictPartyVictory("RD"))
+print(solution.predictPartyVictory("RDD"))

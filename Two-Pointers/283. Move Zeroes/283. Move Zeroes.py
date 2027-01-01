@@ -9,7 +9,7 @@ class Solution:
 solution = Solution()
 nums = [0,1,0,3,12]
 solution.moveZeroes(nums)
-print(nums)  # Output: [1, 3, 12, 0, 0]
+print(nums)
 nums = [0]
 solution.moveZeroes(nums)
-print(nums)  # Output: [0]
+print(nums)

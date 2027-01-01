@@ -8,4 +8,4 @@ class Solution:
         return ""
 
 solution = Solution()
-print(solution.gcdOfStrings("ABCABC", "ABC"))  # Output: "ABC"
+print(solution.gcdOfStrings("ABCABC", "ABC"))

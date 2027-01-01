@@ -19,12 +19,11 @@ class Solution:
             prefix_count[current_sum] = prefix_count.get(current_sum, 0) + 1
             paths += dfs(node.left, current_sum)
             paths += dfs(node.right, current_sum)
-            prefix_count[current_sum] -= 1   # go back, this node is not on the path any more
+            prefix_count[current_sum] -= 1
             return paths
 
         return dfs(root, 0)
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -44,5 +43,5 @@ def build_tree(values):
     return root
 
 solution = Solution()
-print(solution.pathSum(build_tree([10,5,-3,3,2,None,11,3,-2,None,1]), 8))              # Output: 3
-print(solution.pathSum(build_tree([5,4,8,11,None,13,4,7,2,None,None,5,1]), 22))        # Output: 3
+print(solution.pathSum(build_tree([10,5,-3,3,2,None,11,3,-2,None,1]), 8))
+print(solution.pathSum(build_tree([5,4,8,11,None,13,4,7,2,None,None,5,1]), 22))

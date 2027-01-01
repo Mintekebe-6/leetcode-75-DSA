@@ -8,10 +8,10 @@ class Solution:
         for start in range(n):
             if start in visited:
                 continue
-            provinces += 1            # a city we have not seen = a new province
+            provinces += 1
             visited.add(start)
             stack = [start]
-            while stack:              # visit every city in this province
+            while stack:
                 city = stack.pop()
                 for other in range(n):
                     if isConnected[city][other] == 1 and other not in visited:
@@ -20,6 +20,6 @@ class Solution:
         return provinces
 
 solution = Solution()
-print(solution.findCircleNum([[1,1,0],[1,1,0],[0,0,1]]))   # Output: 2
-print(solution.findCircleNum([[1,0,0],[0,1,0],[0,0,1]]))   # Output: 3
-print(solution.findCircleNum([[1,0,0,1],[0,1,1,0],[0,1,1,1],[1,0,1,1]]))   # Output: 1
+print(solution.findCircleNum([[1,1,0],[1,1,0],[0,0,1]]))
+print(solution.findCircleNum([[1,0,0],[0,1,0],[0,0,1]]))
+print(solution.findCircleNum([[1,0,0,1],[0,1,1,0],[0,1,1,1],[1,0,1,1]]))

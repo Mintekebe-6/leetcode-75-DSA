@@ -10,15 +10,13 @@ class TreeNode:
 class Solution:
     def deleteNode(self, root: Optional[TreeNode], key: int) -> Optional[TreeNode]:
         parent, node = None, root
-        while node and node.val != key:       # find the node and its parent
+        while node and node.val != key:
             parent = node
             node = node.left if key < node.val else node.right
-        if node is None:                      # key is not in the tree
+        if node is None:
             return root
 
         if node.left and node.right:
-            # two children: copy the smallest value of the right subtree here,
-            # then remove that smallest node (it has no left child)
             small_parent, small = node, node.right
             while small.left:
                 small_parent, small = small, small.left
@@ -29,8 +27,8 @@ class Solution:
                 small_parent.left = small.right
             return root
 
-        child = node.left if node.left else node.right   # 0 or 1 child
-        if parent is None:                    # deleting the root
+        child = node.left if node.left else node.right
+        if parent is None:
             return child
         if parent.left is node:
             parent.left = child
@@ -38,7 +36,6 @@ class Solution:
             parent.right = child
         return root
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -57,7 +54,6 @@ def build_tree(values):
         i += 1
     return root
 
-# helper to turn a tree back into the LeetCode list form
 def to_list(root):
     values = []
     queue = deque([root])
@@ -74,7 +70,7 @@ def to_list(root):
     return values
 
 solution = Solution()
-print(to_list(solution.deleteNode(build_tree([5,3,6,2,4,None,7]), 3)))   # Output: [5, 4, 6, 2, None, None, 7]
-print(to_list(solution.deleteNode(build_tree([5,3,6,2,4,None,7]), 0)))   # Output: [5, 3, 6, 2, 4, None, 7]
-print(to_list(solution.deleteNode(build_tree([]), 0)))                   # Output: []
-print(to_list(solution.deleteNode(build_tree([5]), 5)))                  # Output: []
+print(to_list(solution.deleteNode(build_tree([5,3,6,2,4,None,7]), 3)))
+print(to_list(solution.deleteNode(build_tree([5,3,6,2,4,None,7]), 0)))
+print(to_list(solution.deleteNode(build_tree([]), 0)))
+print(to_list(solution.deleteNode(build_tree([5]), 5)))

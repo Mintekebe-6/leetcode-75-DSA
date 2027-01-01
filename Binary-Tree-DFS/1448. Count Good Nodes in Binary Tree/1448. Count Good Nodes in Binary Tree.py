@@ -18,7 +18,6 @@ class Solution:
 
         return dfs(root, root.val)
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -38,6 +37,6 @@ def build_tree(values):
     return root
 
 solution = Solution()
-print(solution.goodNodes(build_tree([3,1,4,3,None,1,5])))  # Output: 4
-print(solution.goodNodes(build_tree([3,3,None,4,2])))      # Output: 3
-print(solution.goodNodes(build_tree([1])))                 # Output: 1
+print(solution.goodNodes(build_tree([3,1,4,3,None,1,5])))
+print(solution.goodNodes(build_tree([3,3,None,4,2])))
+print(solution.goodNodes(build_tree([1])))

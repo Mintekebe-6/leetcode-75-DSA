@@ -12,12 +12,11 @@ class Solution:
         node = root
         while node and node.val != val:
             if val < node.val:
-                node = node.left     # smaller values are on the left
+                node = node.left
             else:
-                node = node.right    # bigger values are on the right
+                node = node.right
         return node
 
-# helper to build a tree from the LeetCode list form, None means no node
 def build_tree(values):
     if not values or values[0] is None:
         return None
@@ -36,7 +35,6 @@ def build_tree(values):
         i += 1
     return root
 
-# helper to turn a tree back into the LeetCode list form
 def to_list(root):
     values = []
     queue = deque([root])
@@ -53,6 +51,6 @@ def to_list(root):
     return values
 
 solution = Solution()
-print(to_list(solution.searchBST(build_tree([4,2,7,1,3]), 2)))   # Output: [2, 1, 3]
-print(to_list(solution.searchBST(build_tree([4,2,7,1,3]), 5)))   # Output: []
-print(to_list(solution.searchBST(build_tree([4,2,7,1,3]), 4)))   # Output: [4, 2, 7, 1, 3]
+print(to_list(solution.searchBST(build_tree([4,2,7,1,3]), 2)))
+print(to_list(solution.searchBST(build_tree([4,2,7,1,3]), 5)))
+print(to_list(solution.searchBST(build_tree([4,2,7,1,3]), 4)))

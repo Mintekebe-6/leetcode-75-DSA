@@ -11,7 +11,7 @@ class RecentCounter:
         return len(self.queue)
 
 counter = RecentCounter()
-print(counter.ping(1))     # Output: 1
-print(counter.ping(100))   # Output: 2
-print(counter.ping(3001))  # Output: 3
-print(counter.ping(3002))  # Output: 3
+print(counter.ping(1))
+print(counter.ping(100))
+print(counter.ping(3001))
+print(counter.ping(3002))

@@ -14,6 +14,6 @@ class Solution:
         return longest
 
 solution = Solution()
-print(solution.longestSubarray([1,1,0,1]))            # Output: 3
-print(solution.longestSubarray([0,1,1,1,0,1,1,0,1]))  # Output: 5
-print(solution.longestSubarray([1,1,1]))              # Output: 2
+print(solution.longestSubarray([1,1,0,1]))
+print(solution.longestSubarray([0,1,1,1,0,1,1,0,1]))
+print(solution.longestSubarray([1,1,1]))
